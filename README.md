@@ -11,6 +11,6 @@ A **Cybersecurity Analyst** with an interest in **threat hunting** and **digital
 #
 
 ### 🛠️ Projects
-- **Home SOC / SIEM Stack Lab** (_WIP_)
+- [**Home SOC / SIEM Stack Lab w/ Detection Engineering**](https://github.com/aarondiggs/home-soc-lab)
 
 #
